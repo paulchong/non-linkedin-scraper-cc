@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Generated outputs
+profile-list_enriched_*.xlsx
+screenshots_*/
+review_state.json
+
+# macOS
+.DS_Store
